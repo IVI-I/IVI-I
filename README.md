@@ -25,6 +25,7 @@ Independent digital marketing and web measurement specialist based in Freiburg, 
 #### Community & Standards
 
 - **HTTP Archive Web Almanac (2025):** German translation of the *Generative AI* chapter ([PR #4560](https://github.com/HTTPArchive/almanac.httparchive.org/pull/4560)).
+- **Schema.org:** JSON-LD keyword fixes in live `SpecialAnnouncement` and `Book` examples ([PR #5018](https://github.com/schemaorg/schemaorg/pull/5018)).
 
 ---
 
