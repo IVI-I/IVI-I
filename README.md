@@ -9,7 +9,7 @@ Independent digital marketing and web measurement specialist based in Freiburg, 
 | Repository | Scope | Links |
 |---|---|---|
 | [`de-tracking-ai-2026`](https://github.com/IVI-I/de-tracking-ai-2026) | Replication package & de-identified 972-site dataset for Germany Google Ads advertiser audit (`FW-TR-2026-01`) | [Zenodo DOI](https://doi.org/10.5281/zenodo.24899638) · [EN Study](https://flipworks.de/en/insights/tracking-consent-ai-study-2026/) · [DE Study](https://flipworks.de/insights/tracking-consent-ai-studie-2026/) |
-| [`consent-ai-audit`](https://github.com/IVI-I/consent-ai-audit) | Single-URL CLI, GitHub Action & Agent Skill for pre-consent tracking, Basic/Advanced Consent Mode v2, 19 CMPs, sGTM IP-prefix exposure, `?gclid=` survival, mobile UX, and AI crawler directives | [GitHub Marketplace](https://github.com/marketplace/actions/consent-ai-crawler-audit) · [CLI Docs](https://github.com/IVI-I/consent-ai-audit#usage) · [Agent Skill](https://github.com/IVI-I/consent-ai-audit/blob/main/skills/consent-ai-audit/SKILL.md) |
+| [`consent-ai-audit`](https://github.com/IVI-I/consent-ai-audit) | Single-URL CLI, GitHub Action & Agent Skill for pre-consent tracking, Basic/Advanced Consent Mode v2, 19 CMPs, sGTM IP-prefix exposure, `?gclid=` survival, mobile UX, and AI crawler directives | [PyPI](https://pypi.org/project/consent-ai-audit/) · [GitHub Marketplace](https://github.com/marketplace/actions/consent-ai-crawler-audit) · [CLI Docs](https://github.com/IVI-I/consent-ai-audit#usage) · [Agent Skill](https://github.com/IVI-I/consent-ai-audit/blob/main/skills/consent-ai-audit/SKILL.md) |
 
 ---
 
