@@ -9,7 +9,7 @@ Independent digital marketing and web measurement specialist based in Freiburg, 
 | Repository | Scope | Links |
 |---|---|---|
 | [`de-tracking-ai-2026`](https://github.com/IVI-I/de-tracking-ai-2026) | Replication package & de-identified 972-site dataset for Germany Google Ads advertiser audit (`FW-TR-2026-01`) | [Zenodo DOI](https://doi.org/10.5281/zenodo.24899638) · [EN Study](https://flipworks.de/en/insights/tracking-consent-ai-study-2026/) · [DE Study](https://flipworks.de/insights/tracking-consent-ai-studie-2026/) |
-| [`consent-ai-audit`](https://github.com/IVI-I/consent-ai-audit) | Single-URL Python/Playwright CLI auditor & CI gate for pre-consent tracking, Consent Mode v2 (`gcs`/`gcd`), sGTM WebKit IP-prefix exposure, `?gclid=` survival, mobile banner UX, and AI crawler directives | [CLI Docs](https://github.com/IVI-I/consent-ai-audit#usage) |
+| [`consent-ai-audit`](https://github.com/IVI-I/consent-ai-audit) | Single-URL CLI, GitHub Action & Agent Skill for pre-consent tracking, Basic/Advanced Consent Mode v2, 19 CMPs, sGTM IP-prefix exposure, `?gclid=` survival, mobile UX, and AI crawler directives | [GitHub Marketplace](https://github.com/marketplace/actions/consent-ai-crawler-audit) · [CLI Docs](https://github.com/IVI-I/consent-ai-audit#usage) · [Agent Skill](https://github.com/IVI-I/consent-ai-audit/blob/main/skills/consent-ai-audit/SKILL.md) |
 
 ---
 
@@ -25,7 +25,7 @@ Independent digital marketing and web measurement specialist based in Freiburg, 
 #### Community & Standards
 
 - **Schema.org:** Fixed invalid JSON-LD keywords (`@url`, `@lang`) in live `SpecialAnnouncement` and `Book` examples ([PR #5018](https://github.com/schemaorg/schemaorg/pull/5018), merged).
-- **IETF `aipref` (`ai-control`):** Submitted empirical deployment data on CDN-prepended duplicate `User-agent: *` groups in `robots.txt` ([archive](https://mailarchive.ietf.org/arch/msg/ai-control/RlfcuUM4v-pAOunBi9xebW2ibdI/)).
+- **IETF `aipref` (`ai-control`):** Submitted empirical deployment data on CDN-prepended duplicate `User-agent: *` groups in `robots.txt` ([field data](https://mailarchive.ietf.org/arch/msg/ai-control/RlfcuUM4v-pAOunBi9xebW2ibdI/) · [RFC 9309 follow-up](https://mailarchive.ietf.org/arch/msg/ai-control/yB86qWqWs0G2O7z9nTy4nWUAuCg/)).
 - **HTTP Archive Web Almanac (2025):** German translation of the *Generative AI* chapter ([PR #4560](https://github.com/HTTPArchive/almanac.httparchive.org/pull/4560), pending review).
 
 ---
