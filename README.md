@@ -24,6 +24,7 @@ Independent digital marketing and web measurement specialist based in Freiburg, 
 
 #### Community & Standards
 
+- **HTTP Archive (`wappalyzer`):** Added `consentmanager` CMP detection including first-party CNAME setups (`cmpmngr.host` / `cmpmngr_queryfile`) for global HTTP Archive crawls ([PR #448](https://github.com/HTTPArchive/wappalyzer/pull/448), merged).
 - **Schema.org:** Fixed invalid JSON-LD keywords (`@url`, `@lang`) in live `SpecialAnnouncement` and `Book` examples ([PR #5018](https://github.com/schemaorg/schemaorg/pull/5018), merged).
 - **IETF `aipref` (`ai-control`):** Submitted empirical deployment data on CDN-prepended duplicate `User-agent: *` groups in `robots.txt` ([field data](https://mailarchive.ietf.org/arch/msg/ai-control/RlfcuUM4v-pAOunBi9xebW2ibdI/) · [RFC 9309 follow-up](https://mailarchive.ietf.org/arch/msg/ai-control/yB86qWqWs0G2O7z9nTy4nWUAuCg/)).
 - **HTTP Archive Web Almanac (2025):** German translation of the *Generative AI* chapter ([PR #4560](https://github.com/HTTPArchive/almanac.httparchive.org/pull/4560), pending review).
